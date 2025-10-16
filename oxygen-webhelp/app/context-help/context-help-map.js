@@ -1,1 +1,1 @@
-var contextHelpMap = [];
+var contextHelpMap = [{"appname":"", "appid":"developer", "path":"topics/developer.html"}];

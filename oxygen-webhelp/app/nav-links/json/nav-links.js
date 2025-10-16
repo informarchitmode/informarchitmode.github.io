@@ -1,1 +1,1 @@
-define({"title":"<span class=\"title\">Information architecture model<\/span>","topics":[]});
+define({"title":"<span class=\"title\">Information architecture model<\/span>","topics":[{"title":"Developer","shortdesc":"<p class=\"shortdesc\">this documentation serves for developing purposes <\/p>","href":"topics\/developer.html","attributes":{"data-id":"developer"},"menu":{"hasChildren":false},"tocID":"developer-d148e17","topics":[]}]});
